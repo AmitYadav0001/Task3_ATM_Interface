@@ -24,7 +24,8 @@ It simulates basic banking operations with a secure PIN validation system.
 ## ▶️ How to Run
 1. Clone this repository:
    ```bash
-   git clone https://github.com/your-username/Task3_ATM_Interface.git
+    git clone https://github.com/AmitYadav0001/Task3_ATM_Interface.git
+
 ## ✨ Author
 - Amit Yadav  
 (CodSoft Internship Project – Task 3)
